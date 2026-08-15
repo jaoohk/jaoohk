@@ -1,12 +1,12 @@
-<div align="center">
+﻿<div align="center">
 
 ### Olá, eu sou João Henrique F. Lima 👋
 
-**Criador do [The Code Architects](https://github.com/jaoohk/The-Code-Architects)** — múltiplos terminais de IA em um canvas infinito.
+**Criador do The Code Architects** — múltiplos terminais de IA em um canvas infinito _(projeto privado)_.
 
 ---
 
-![The Code Architects](https://raw.githubusercontent.com/jaoohk/The-Code-Architects/main/assets/banner.png)
+<img src="banner.png" alt="The Code Architects" width="100%" style="max-width: 700px; border-radius: 12px;" />
 
 ---
 
@@ -28,7 +28,7 @@ Múltiplos terminais de IA em um canvas infinito, com conexões visuais e acesso
 ![xterm.js](https://img.shields.io/badge/xterm.js-6.0-4f8cff.svg)
 ![node-pty](https://img.shields.io/badge/node--pty-1.1-46d084.svg)
 
-**[Ver repositório →](https://github.com/jaoohk/The-Code-Architects)**
+**Projeto privado — não disponível publicamente.**
 
 ---
 
@@ -54,3 +54,5 @@ Múltiplos terminais de IA em um canvas infinito, com conexões visuais e acesso
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jaoohk&layout=compact&theme=dark&hide_border=true)
 
 </div>
+
+
