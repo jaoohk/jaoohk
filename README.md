@@ -49,10 +49,13 @@ Múltiplos terminais de IA em um canvas infinito, com conexões visuais e acesso
 
 <div align="center">
 
-![João GitHub stats](https://github-readme-stats.vercel.app/api?username=jaoohk&show_icons=true&theme=dark&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jaoohk&layout=compact&theme=dark&hide_border=true)
+| | |
+|---|---|
+| 💻 Foco | Electron · Node.js · IA & Automação |
+| 🏗️ Projeto principal | The Code Architects _(privado)_ |
+| 📍 Localização | Brasil |
 
 </div>
+
 
 
